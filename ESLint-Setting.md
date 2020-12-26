@@ -117,3 +117,16 @@ Example:
     }
 }
 ```
+### ESLint CLI
+`--fix` : fix the files when ESLint can. 
+
+`.`: lints every file present in the codebase
+
+```
+{
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix ."
+  }
+}
+```
